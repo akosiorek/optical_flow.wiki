@@ -1,4 +1,8 @@
-Events data
+## Class Diagram:
+https://drive.draw.io/?#G0Bzm0C5qQGMA1aUxES2ZKMUZBZ0U
+
+
+## Events data
 
 https://www.dropbox.com/s/k8f3i8wjiknpud0/events_1.tsv?dl=0
 

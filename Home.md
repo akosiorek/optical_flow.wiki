@@ -12,4 +12,8 @@ event file for c++ (or convert it yourself using edvstools!)
 [event file in binary format for edvstools](https://www.dropbox.com/s/k6i8z2jkpe1qpvg/events.bin?dl=0)
 
 ## run exe
-./src/exe -f ~/git/optical_flow/data/events.bin --logdir ~/log/ --logtostderr 1
+without logging to stderr:
+src/optical_flow.bin -f '/home/dadrian/git/optical_flow/data/events.bin?dt=0?\&ts=1000' --logdir ~/tmp
+with logging to stderr:
+src/optical_flow.bin -f '/home/dadrian/git/optical_flow/data/events.bin?dt=0?\&ts=1000' --logdir ~/tmp/ --logtostderr 1
+

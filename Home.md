@@ -13,7 +13,10 @@ event file for c++ (or convert it yourself using edvstools!)
 
 ## run exe
 without logging to stderr:
-src/optical_flow.bin -f '/home/dadrian/git/optical_flow/data/events.bin?dt=0?\&ts=1000' --logdir ~/tmp
+
+`src/optical_flow.bin -f '/home/dadrian/git/optical_flow/data/events.bin?dt=0?\&ts=1000' --logdir ~/tmp`
+
 with logging to stderr:
-src/optical_flow.bin -f '/home/dadrian/git/optical_flow/data/events.bin?dt=0?\&ts=1000' --logdir ~/tmp/ --logtostderr 1
+
+`src/optical_flow.bin -f '/home/dadrian/git/optical_flow/data/events.bin?dt=0?\&ts=1000' --logdir ~/tmp/ --logtostderr 1`
 

@@ -11,8 +11,8 @@ https://www.dropbox.com/s/vn0pv2xmhi2v497/events_2.tsv?dl=0
 event file for c++ (or convert it yourself using edvstools!)
 [event file in binary format for edvstools](https://www.dropbox.com/s/k6i8z2jkpe1qpvg/events.bin?dl=0)
 
-## Events data
-jaerviewer visualization of ground truth data
+## jaerviewer visualization of ground truth data
+
 https://www.dropbox.com/sh/gm0wsv6lq7xpqz2/AACcQOBQCd7j-uJs6QDAfSNGa?dl=0
 
 
